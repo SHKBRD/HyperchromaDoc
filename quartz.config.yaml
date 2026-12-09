@@ -16,8 +16,14 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
+      title: 
+        name: Audiowide
+        weights: [700, 1000]
+      header: 
+        name: Audiowide
+        weights: [400, 700]
+      body: 
+        name: Electrolize
       code: IBM Plex Mono
     colors:
       lightMode:

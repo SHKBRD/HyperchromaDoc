@@ -1,17 +1,12 @@
 These are the serums that [[Chromatics|Chromatics]] can use.
 
-- [[Serums#Transformation Serum]]
-- [[Serums#Healing Serum]]
-
-Serums are made to cater to a specific agency's color, and serve various purposes for the Chromatics.
-
 # Transformation Serum
 
-Transforms the injected person into a Chromatic of a specific agency's color. Initiates [[Blood Encoding|blood encoding]], provides higher pain tolerance, higher endurance, heightened senses, significantly slower metabolism, and a reduced need for sleep/rest.
+Transforms the injected person into a Chromatic of their [[Agency]]'s [[Chroma]]. Initiates [[Blood Encoding|blood encoding]], provides higher pain tolerance, higher endurance, heightened senses, significantly slower metabolism, and a reduced need for sleep/rest.
 
 # Healing Serum
 
-Regenerates damaged body parts. As the serum flows through the Chromatic's bloodstream, it seeks the nearest damaged/open wounds and uses its own molecules to generate new cells in place of the damaged/torn cells. This heals wounds entirely, prevents bleeding, and it relieves pain fairly quickly once the damaged cells are regenerated.
+Regenerates damaged body parts. As the serum flows through the Chromatic's bloodstream, it seeks the nearest damaged/open wounds and uses its own molecules to generate new cells in place of the damaged/torn muscles. This heals wounds entirely, prevents bleeding, and it relieves pain fairly quickly once the damaged cells are regenerated.
 
 This serum does not recreate severed body parts, but the serum does try its best to heal the exposed flesh as cleanly as possible. For example, if the serum entered the bloodstream of an arm that is severed of its hand, it would round off the arm's stump, generating flesh that covers the wound, and would repair the nearest nerve routes to alleviate any disorientation that comes with not having a hand anymore.
 

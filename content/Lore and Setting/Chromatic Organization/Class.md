@@ -1,18 +1,19 @@
-# Basic Overview
-
-Every [[Chromatics|Chromatic]] is ranked amongst other Chromatics via their Class. The Class Rank indicates the Chromatic's skill in fighting opposing Chromatics, and it is increased via earning credits. All Chromatics start out with a Class rank of Class 1. The highest Class that a Chromatic can reach via credits is Class 9, though exactly one Chromatic at any given time can also have the [[Class 10]] ranking, which is awarded upon killing the current Class 10.
+Every [[Chromatics|Chromatic]] is ranked amongst other Chromatics via their Class, which is a number that ranges from 1-10. The Class Rank indicates the Chromatic's skill in fighting opposing Chromatics and completing missions, and it is increased via earning credits towards their next class. All Chromatics start out with a rank of Class 1. The highest Class that a Chromatic can reach via accumulating credits is Class 9, and exactly one Chromatic at any given time can also have the [[Class 10]] ranking, which is awarded upon killing the current Class 10.
 
 A Chromatic's current Class is indicated via their [[Rank Badge]].
 
-Credits are only rewarded if a Chromatic, using their own weapon, successfully lands the last lethal wound upon an opposing Chromatic. This must be done using the Chromatic's assigned weapon, since the blood of the opposing Chromatic will be [[Mesh Metal|stored in their blade]], which is then later used to credit the Chromatic if they [[Weapon Rinsing|rinse their weapon]]. If that Chromatic was the last person to land a lethal wound upon the opposing Chromatic, and the opposing Chromatic is dead by the time the weapon is rinsed, the surviving Chromatic is then awarded credits.
+# Conditions for attaining Credits
+Completing missions may reward a Chromatic with credits towards their rank. The amount of credits earned depends on the difficulty of the mission.
+
+Credits are also rewarded if a Chromatic, using their own weapon, successfully lands the last lethal wound upon an opposing Chromatic. This must be done using the Chromatic's assigned weapon, since the blood of the opposing Chromatic will be [[Mesh Metal|stored in their blade]], which is then later used to credit the Chromatic if they [[Weapon Rinsing|rinse their weapon]]. If that Chromatic was the last person to land a lethal wound upon the opposing Chromatic, and the opposing Chromatic is dead by the time the weapon is rinsed, the surviving Chromatic is then awarded credits.
 
 It should be noted that until a Chromatic's weapon is rinsed, a Chromatic's Class will remain the same even if they earn enough credits to qualify for a Class promotion.
 
 The credit requirement to promote to a higher Class is the same as the Chromatic's current rank. For example, a Class 5 Chromatic will need to acquire 5 credits in order to reach Class 6, and a Class 3 Chromatic would need 3 credits to promote to Class 4, etc.
 
-# More Details
+# Amount of credits earned per-kill
 
-The amount of credits awarded per each kill is primarily based on the difference in Class between the two Chromatics. If there is no difference between the two Chromatic's classes, one credit is awarded. If there is a difference, the awarded credits are multiplied or divided by two for every Class higher or lower than the surviving Chromatic.
+The amount of credits awarded per each kill is primarily based on the difference in Class between the two Chromatics. If there is no difference between the two Chromatic's classes, 1 credit is awarded. If there is a difference, the awarded credits are multiplied or divided by 2 for every Class higher or lower than the surviving Chromatic.
 
 In the event that a Chromatic earns more credits than required for a particular rank, the leftover credits are carried over after the promotion.
 
