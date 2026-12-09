@@ -14,4 +14,4 @@ Chroma is typically found in multiple places across the [[Chromatic Organization
 # Properties
 Chroma and its range of colors are visible to any human, though its appearance is often overwhelming and irritable for those who are not used to seeing Chroma.
 
-Chroma loses its intensity when it is not exposed to a source of organic energy storage molecules, which, in the case of a Chromatic's blood, is primarily sourced from their live blood cells. 
+Chroma loses its intensity when it is not exposed to a source of organic energy storage molecules, which, in the case of a Chromatic's blood, is primarily sourced from their live blood cells. This makes Chromatic blood turn black over time after it leaves a Chromatic's body or if a Chromatic dies.

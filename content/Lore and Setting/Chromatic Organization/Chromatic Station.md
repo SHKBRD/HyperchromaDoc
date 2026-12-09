@@ -2,7 +2,7 @@ Chromatic Stations act as hubs for the [[Chromatics|Chromatics]], and they provi
 
 They provide:
 
-- [[#Housing/Living|Housing/Living spaces]]
+- [[#Personal Spaces]]
 - [[#Dining/Food|Dining/Food in general]]
 - [[#Healing/Recovery services|Healing and recovery services]]
 - [[Mission Control/Briefings]]
@@ -12,9 +12,9 @@ They provide:
 - [[Chromatic Station Transporation|Transportation to other stations]]
 - [[Small personal storages]]
 
-# Housing/Living
+# Personal Spaces
 
-There are various bedrooms and personal spaces that Chromatics can rent out using their [[Points]]. These rooms can be occupied with any amount of people at a time, and the rooms generally serve to give private time between any Chromatics who stay in them. Chromatics can also rent the bedrooms if they want to sleep at all. Because of the reduced need for rest due to the [[Serums#Initial Serum|Initial Serum]] taken by all Chromatics, Chromatics usually take some kind of drug that aids with falling asleep, which is typically provided with the room.
+There are various bedrooms and personal spaces that Chromatics can rent out using their [[Points]]. These rooms can be occupied with any amount of people at a time, and the rooms generally serve to give private time between any Chromatics who stay in them. Chromatics can also rent the bedrooms if they want to sleep in the station. Because of the reduced need for rest due to the [[Serums#Transformation Serum|Transformation Serum]] taken by all Chromatics, Chromatics usually take some kind of drug that aids with falling asleep, which is typically provided with the room.
 
 # Dining/Food
 

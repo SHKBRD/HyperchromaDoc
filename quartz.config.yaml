@@ -16,13 +16,13 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      title: 
+      title:
         name: Audiowide
         weights: [700, 1000]
-      header: 
+      header:
         name: Audiowide
         weights: [400, 700]
-      body: 
+      body:
         name: Electrolize
       code: IBM Plex Mono
     colors:
